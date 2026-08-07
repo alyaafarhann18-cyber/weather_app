@@ -127,9 +127,9 @@ API Part -----------------------------------------------------------------------
 '''
 
 load_dotenv('.env', override=True)
-W_APP_KEY = os.getenv('W_APP_KEY')  
-W_KEY = os.getenv('W_KEY')          
 
+W_APP_KEY = st.secrets.get("W_APP_KEY") or os.getenv("W_APP_KEY")
+W_KEY = st.secrets.get("W_KEY") or os.getenv("W_KEY")
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
