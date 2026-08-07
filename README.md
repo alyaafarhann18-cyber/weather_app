@@ -9,5 +9,5 @@ weather tracker is application that monitors, displays, and forecasts tomorrow w
 https://youtu.be/WZBCdALelwk
 
 # streamlit app:
-https://ktzpzztdyg7bkaecyzn5n5.streamlit.app/
+https://weatherapp-pyqtnfvbcxp3pmc6cfeig7.streamlit.app/
 
