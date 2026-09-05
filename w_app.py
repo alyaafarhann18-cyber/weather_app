@@ -27,7 +27,7 @@ st.markdown(
 with st.sidebar:
     add_radio = st.radio(
         "",
-        ["Welcome page","Record a new weather observation","Fetch Live Weather","AI Outfit Recommendation", "View weather statistics","Search observations by date","View all observations","temperature trends","Search by month or season","predict tomorrow's weather","compare current year data with previous years","track and display record-breaking temperatures or conditions"]
+        ["Record a new weather observation","Fetch Live Weather","AI Outfit Recommendation", "View weather statistics","Search observations by date","View all observations","temperature trends","Search by month or season","predict tomorrow's weather","compare current year data with previous years","track and display record-breaking temperatures or conditions"]
     )
     
 
